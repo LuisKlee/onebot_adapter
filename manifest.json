@@ -1,0 +1,33 @@
+{
+    "name": "onebot_adapter",
+    "display_name": "OneBot 11 标准适配器",
+    "version": "1.0.0",
+    "description": "标准 OneBot 11 协议适配器，兼容 Napcat / SnowLuma / LLOneBot / go-cqhttp 等实现",
+    "author": "luiklee",
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "adapter",
+            "component_name": "onebot_adapter",
+            "dependencies": []
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0",
+    "python_dependencies": [
+        "orjson>=3.10.0"
+    ],
+    "dependencies_required": true,
+    "categories": [
+        "tool"
+    ],
+    "tags": [
+        "adapter",
+        "onebot",
+        "qq",
+        "websocket"
+    ]
+}
